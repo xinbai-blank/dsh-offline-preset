@@ -21,10 +21,10 @@
 
 ## 安装
 
-设计中的安装方式（从 GitHub）：
+从 GitHub 安装：
 
 ```bash
-dsh plugin add github:<owner>/dsh-offline-preset
+dsh plugin add github:xinbai-blank/dsh-offline-preset
 # 或用 #<ref> 锁定分支 / 标签 / 提交
 ```
 

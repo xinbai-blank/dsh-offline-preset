@@ -4,6 +4,10 @@
   "description": "DSH agent preset: the shipped standard mode without web tools and without subagent capabilities.",
   "license": "MIT",
   "private": false,
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/xinbai-blank/dsh-offline-preset.git"
+  },
   "type": "module",
   "keywords": [
     "dsh",

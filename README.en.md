@@ -21,10 +21,10 @@ Every other plugin row (platform-conditional bash/pwsh, file read/write and sear
 
 ## Install
 
-Planned install path (from GitHub):
+Install from GitHub:
 
 ```bash
-dsh plugin add github:<owner>/dsh-offline-preset
+dsh plugin add github:xinbai-blank/dsh-offline-preset
 # or pin a branch / tag / commit with #<ref>
 ```
 
