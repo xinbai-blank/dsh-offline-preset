@@ -24,7 +24,7 @@ Every other plugin row (platform-conditional bash/pwsh, file read/write and sear
 Install from npm:
 
 ```bash
-dsh plugin add dsh-plugin-offline-preset
+dsh plugin add dsh-offline-preset
 ```
 
 Or directly from GitHub (`#<ref>` pins a branch / tag / commit):

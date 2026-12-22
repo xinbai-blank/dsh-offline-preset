@@ -1,5 +1,5 @@
 {
-  "name": "dsh-plugin-offline-preset",
+  "name": "dsh-offline-preset",
   "version": "1.0.0",
   "description": "DSH agent preset: the shipped standard mode without web tools and without subagent capabilities.",
   "license": "MIT",

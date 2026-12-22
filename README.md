@@ -24,7 +24,7 @@
 从 npm 安装：
 
 ```bash
-dsh plugin add dsh-plugin-offline-preset
+dsh plugin add dsh-offline-preset
 ```
 
 也可以直接从 GitHub 安装（`#<ref>` 可锁定分支 / 标签 / 提交）：
