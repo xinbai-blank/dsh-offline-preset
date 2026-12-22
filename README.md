@@ -21,11 +21,16 @@
 
 ## 安装
 
-从 GitHub 安装：
+从 npm 安装：
+
+```bash
+dsh plugin add dsh-plugin-offline-preset
+```
+
+也可以直接从 GitHub 安装（`#<ref>` 可锁定分支 / 标签 / 提交）：
 
 ```bash
 dsh plugin add github:xinbai-blank/dsh-offline-preset
-# 或用 #<ref> 锁定分支 / 标签 / 提交
 ```
 
 安装后，新建会话的“模式”列表末尾会出现 **标准（无联网·无子代理）**。它不会自动成为默认模式。

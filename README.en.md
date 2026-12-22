@@ -21,11 +21,16 @@ Every other plugin row (platform-conditional bash/pwsh, file read/write and sear
 
 ## Install
 
-Install from GitHub:
+Install from npm:
+
+```bash
+dsh plugin add dsh-plugin-offline-preset
+```
+
+Or directly from GitHub (`#<ref>` pins a branch / tag / commit):
 
 ```bash
 dsh plugin add github:xinbai-blank/dsh-offline-preset
-# or pin a branch / tag / commit with #<ref>
 ```
 
 After installing, new sessions offer **标准（无联网·无子代理）** at the end of the mode list. It never becomes the default preset by itself.
