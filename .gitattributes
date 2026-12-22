@@ -1,0 +1,7 @@
+# This bundle is pure YAML/JSON/Markdown; keep LF so cordis.patch.yml stays byte-stable.
+* text=auto eol=lf
+*.yml text eol=lf
+*.yaml text eol=lf
+*.json text eol=lf
+*.md text eol=lf
+*.mjs text eol=lf

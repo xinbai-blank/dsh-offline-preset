@@ -1,0 +1,33 @@
+{
+  "name": "dsh-plugin-offline-preset",
+  "version": "1.0.0",
+  "description": "DSH agent preset: the shipped standard mode without web tools and without subagent capabilities.",
+  "license": "MIT",
+  "private": false,
+  "type": "module",
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "dsh-bundle",
+    "deepseek-harness",
+    "agent-preset",
+    "offline",
+    "no-web",
+    "no-subagent"
+  ],
+  "files": [
+    "cordis.patch.yml",
+    "tools/",
+    "LICENSE",
+    "README.md",
+    "README.en.md"
+  ],
+  "engines": {
+    "dsh": "0.2.2-rc.5"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}
